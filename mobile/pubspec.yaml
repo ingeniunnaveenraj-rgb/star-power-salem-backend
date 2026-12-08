@@ -1,0 +1,21 @@
+name: star_power_salem
+description: Star Power Salem managed field calling workspace.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^10.1.2
+  excel: ^4.0.6
+  pdf: ^3.11.3
+  archive: ^3.6.1
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  http: 1.5.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,14 @@
+node_modules/
+.netlify/
+.env*
+*.jks
+*.keystore
+key.properties
+.dart_tool/
+.flutter-plugins-dependencies
+.gradle/
+local.properties
+android/app/build/
+mobile/build/
+mobile/android/.kotlin/
+*.iml
